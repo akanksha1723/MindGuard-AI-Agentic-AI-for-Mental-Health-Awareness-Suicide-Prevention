@@ -1,0 +1,17 @@
+{
+  "name": "mindguard-ai",
+  "version": "1.0.0",
+  "description": "MindGuard AI – Agentic AI for Mental Health Awareness & Suicide Prevention",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && npm run seed",
+    "test": "cd server && npm test && cd ../client && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
